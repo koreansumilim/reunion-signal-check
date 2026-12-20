@@ -17,6 +17,7 @@
 
 - 모바일 우선 · 외부 CDN/폰트/스크립트 없음 · 순수 HTML/CSS/JS
 - 디자인: **미드나잇 라벤더 × 소프트 아이보리** (달·별 모티프) — 썸마디 등 다른 웹툴과 구분되는 톤
+- **감성 일러스트 2장** (`previews/illust/hero_illust.png` 달빛 드는 밤의 창가, `previews/illust/cta_illust.png` 달빛 아래 카페 골목) — `images` CLI로 생성한 무텍스트 일러스트. 히어로(결과 미리보기 칩과 함께)와 결과 화면의 로드맵 CTA 카드 상단에 배치
 - 10문항: 이별 통보 주체 · 이별 사유(5유형) · 경과 기간 · 연락/차단 상태 · 마지막 대화 분위기 · 교제 기간 · 이별 후 내 행동 · 상대 근황 · 상대 반응 · 지금 필요한 것
 
 ### 결과 화면
@@ -75,8 +76,8 @@ cd projects/reunion-signal-check
 python3 tests/verify.py                                   # 로컬 (임시 HTTP 서버)
 python3 tests/verify.py https://koreansumilim.github.io/reunion-signal-check/   # 라이브
 ```
-- 결과: 로컬 **73/73 통과** (`tests/report.json`), 라이브 결과는 `tests/live_report.json`
-- 검증 범위: SEO/OG/canonical/robots/sitemap · 랜딩·4단계 카드·FAQ·희망 톤 · 퀴즈 10문항 풀 플로우(진행률·이전 선택 유지·키보드) · 4개 아키타입 등급/밴드/확률/냉각기 일치 · 희망 단절 문구 부재 · CTA(활성·라벨·새 탭·config 일치) · 면책·안전 문구 · 공유 링크 `?a=` 왕복 · 모바일 390/데스크톱 1280 가로 스크롤 0 · 콘솔 에러 0 · 실패/외부 요청 0
+- 결과: 로컬 **78/78 통과** (`tests/report.json`), 라이브 **62/62 통과** (`tests/live_report.json`)
+- 검증 범위: SEO/OG/canonical/robots/sitemap · 랜딩·4단계 카드·FAQ·희망 톤 · 퀴즈 10문항 풀 플로우(진행률·이전 선택 유지·키보드) · 4개 아키타입 등급/밴드/확률/냉각기 일치 · 희망 단절 문구 부재 · CTA(활성·라벨·새 탭·config 일치) · 면책·안전 문구 · 공유 링크 `?a=` 왕복 · 히어로·CTA 감성 일러스트 로드/레이아웃 · 모바일 390/데스크톱 1280 가로 스크롤 0 · 콘솔 에러 0 · 실패/외부 요청 0
 
 ### 배포 절차 (기존 계산기·진단기와 동일)
 이 작업 환경의 `gh` 토큰은 무효이므로, 브라우저(`koreansumilim`) 세션으로 임시 fine-grained PAT(저장소 1개 · Contents R/W · Pages R/W · 7일)를 만들어 `vault capture-secret ... --click <ref>`로 **값 노출 없이** 캡처한 뒤, GitHub Git Data API로 푸시하고, 푸시 직후 GitHub Settings에서 토큰을 삭제(401 확인)하고 `vault delete-secret`으로 정리합니다.
@@ -89,6 +90,7 @@ projects/reunion-signal-check/
 ├── index.html · styles.css · app.js · config.js
 ├── robots.txt · sitemap.xml · .nojekyll
 ├── previews/                    # og.png, 랜딩·퀴즈·결과 스크린샷
+│   └── illust/                  # hero_illust.png · cta_illust.png (감성 일러스트)
 ├── tests/verify.py · report.json · live_report.json
 └── guide/                       # ⚠️ 유료 상품 — GitHub에 올리지 않음
     ├── reunion-roadmap-guide.pdf

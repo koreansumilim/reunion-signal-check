@@ -179,6 +179,8 @@ def main():
               os.path.exists(os.path.join(PREVIEWS, "og.png")))
         check("static.pdf", "유료 PDF 20~24쪽 · 파일 존재",
               os.path.exists(os.path.join(ROOT, "guide", "reunion-roadmap-guide.pdf")))
+        check("static.illust", "감성 일러스트 2장 존재 (hero_illust·cta_illust)",
+              all(os.path.exists(os.path.join(PREVIEWS, "illust", f)) for f in ["hero_illust.png", "cta_illust.png"]))
         # ctee 상품 URL이 config에 반영됐는지 (로컬 config 기준)
         m = re.search(r"cteeUrl:\s*'([^']+)'", cfgj)
         ctee_url = m.group(1) if m else ""
@@ -210,6 +212,9 @@ def main():
         check("landing.hopeful", "랜딩에 희망 톤 문장 포함", HOPEFUL_STEM in page.inner_text("#tiers"))
         check("landing.disclaimer", "푸터 참고용 안내 문구", EXPECTED_DISCLAIMER in page.inner_text(".site-footer"))
         check("landing.brand", "config brandName 반영", "재회 시그널 체크" in page.inner_text(".brand-name"))
+        check("landing.hero_illust", "히어로 감성 일러스트 로드 완료(naturalWidth>0)",
+              page.evaluate("() => { const i = document.querySelector('.hero-art img'); return !!i && i.complete && i.naturalWidth > 200; }"))
+        check("landing.hero_chip", "히어로 결과 미리보기 칩 표시", page.is_visible(".preview-chip"))
         metrics["landing_desktop_hscroll"] = get_no_hscroll(page)
         check("landing.desktop_nohscroll", "데스크톱 1280 랜딩 가로 스크롤 0", metrics["landing_desktop_hscroll"] == 0, metrics["landing_desktop_hscroll"])
         os.makedirs(PREVIEWS, exist_ok=True)
@@ -285,6 +290,12 @@ def main():
             page.locator("#cta-card").scroll_into_view_if_needed()
             page.wait_for_timeout(120)
             page.screenshot(path=os.path.join(PREVIEWS, "cta_card.png"))
+        page.locator("#cta-card").scroll_into_view_if_needed()
+        page.wait_for_timeout(700)
+        check("cta.illust", "로드맵 CTA 카드 감성 일러스트 로드 완료(naturalWidth>0)",
+              page.evaluate("() => { const i = document.querySelector('#cta-card .cta-art img'); return !!i && i.complete && i.naturalWidth > 200; }"))
+        check("cta.illust_layout", "CTA 일러스트가 카드 폭 안에 표시(가로 넘침 0)",
+              page.evaluate("() => { const c = document.querySelector('#cta-card').getBoundingClientRect(); const i = document.querySelector('#cta-card .cta-art img').getBoundingClientRect(); return i.width > 200 && i.right <= c.right + 1 && i.left >= c.left - 1; }"))
 
         # ---------- 공유/복사 ----------
         ctx.grant_permissions(["clipboard-read", "clipboard-write"], origin=origin)

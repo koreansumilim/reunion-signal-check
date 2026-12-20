@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T18:16:07+09:00",
+ "generated_at": "2026-12-20T18:25:08+09:00",
  "mode": "local",
- "base_url": "http://127.0.0.1:48145/",
- "passed": 73,
- "total": 73,
+ "base_url": "http://127.0.0.1:48581/",
+ "passed": 78,
+ "total": 78,
  "failed": 0,
  "metrics": {
   "landing_desktop_hscroll": 0,
@@ -70,6 +70,12 @@
   {
    "id": "static.pdf",
    "name": "유료 PDF 20~24쪽 · 파일 존재",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "static.illust",
+   "name": "감성 일러스트 2장 존재 (hero_illust·cta_illust)",
    "ok": true,
    "detail": ""
   },
@@ -148,6 +154,18 @@
   {
    "id": "landing.brand",
    "name": "config brandName 반영",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "landing.hero_illust",
+   "name": "히어로 감성 일러스트 로드 완료(naturalWidth>0)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "landing.hero_chip",
+   "name": "히어로 결과 미리보기 칩 표시",
    "ok": true,
    "detail": ""
   },
@@ -251,7 +269,7 @@
    "id": "result.url_sync",
    "name": "결과 URL에 ?a= 코드 기록",
    "ok": true,
-   "detail": "http://127.0.0.1:48145/?a=0023232101"
+   "detail": "http://127.0.0.1:48581/?a=0023232101"
   },
   {
    "id": "result.desktop_nohscroll",
@@ -286,6 +304,18 @@
   {
    "id": "cta.title_price",
    "name": "카드에 상품명·9,900원·24쪽 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "cta.illust",
+   "name": "로드맵 CTA 카드 감성 일러스트 로드 완료(naturalWidth>0)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "cta.illust_layout",
+   "name": "CTA 일러스트가 카드 폭 안에 표시(가로 넘침 0)",
    "ok": true,
    "detail": ""
   },

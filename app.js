@@ -542,6 +542,7 @@
       '</article>' +
 
       '<article class="cta-card" id="cta-card" data-cta-state="' + (link.live ? 'active' : 'fallback') + '">' +
+        '<figure class="cta-art"><img src="previews/illust/cta_illust.png" width="1344" height="756" alt="달빛 아래 따뜻한 불빛이 새어 나오는 조용한 카페 골목" loading="lazy"></figure>' +
         '<span class="cta-moon" aria-hidden="true"></span>' +
         '<div class="cta-in">' +
           '<span class="cta-kicker">KJI 출판 · 재회 로드맵</span>' +
