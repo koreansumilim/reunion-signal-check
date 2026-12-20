@@ -26,13 +26,13 @@ window.REUNION_CONFIG = {
   guide: {
     title: '이별 후 재회 타이밍 & 상황별 첫 카톡 실전 로드맵',
     priceLabel: '9,900원',
-    pageLabel: 'A4 24쪽 PDF',
+    pageLabel: 'A4 26쪽 PDF',
     /* 크티 상품 등록 후 발급된 URL (예: https://ctee.kr/item/store/000000) */
     cteeUrl: 'https://ctee.kr/item/store/131770',
     /* CTA 버튼 라벨 — 낮은 구간에서도 "지금부터 준비할 수 있는 해결책" 중심으로 */
     ctaLabel: '실수 없이 다시 연결되는 상황별 첫 카톡 25선 & 재회 로드맵 보기 (9,900원)',
     ctaNote: '구매 즉시 PDF 다운로드 · 크티 KJI 출판',
-    ctaChips: ['이별 사유 5유형 진단표', '냉각기 기간 계산법', '상황별 첫 카톡 25선', '최악의 멘트 12선', '답장→만남 3단계', '재발 방지 체크리스트'],
+    ctaChips: ['이별 사유 5유형 진단표', '냉각기 기간 계산법', '상황별 첫 카톡 25선', '만능 조립 공식', '2·3·4턴 후속 대화', '최악의 멘트 12선', '답장→만남 3단계', '재발 방지 체크리스트'],
     fallbackUrl: 'https://ctee.kr/place/kjibooks',
     fallbackLabel: 'KJI 출판 플레이스 둘러보기'
   },

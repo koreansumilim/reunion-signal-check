@@ -177,7 +177,7 @@ def main():
               "<loc>https://koreansumilim.github.io/reunion-signal-check/</loc>" in sitemap)
         check("static.og_image", "previews/og.png 존재(1200x630)",
               os.path.exists(os.path.join(PREVIEWS, "og.png")))
-        check("static.pdf", "유료 PDF 20~24쪽 · 파일 존재",
+        check("static.pdf", "유료 PDF 20~28쪽 · 파일 존재",
               os.path.exists(os.path.join(ROOT, "guide", "reunion-roadmap-guide.pdf")))
         check("static.illust", "감성 일러스트 2장 존재 (hero_illust·cta_illust)",
               all(os.path.exists(os.path.join(PREVIEWS, "illust", f)) for f in ["hero_illust.png", "cta_illust.png"]))
@@ -283,9 +283,9 @@ def main():
         cta_text = page.inner_text("#cta-btn")
         check("cta.label", "CTA 라벨 = steering 문구 (9,900원·첫 카톡 25선)", "상황별 첫 카톡 25선" in cta_text and "9,900원" in cta_text and "재회 로드맵 보기" in cta_text, cta_text.strip())
         check("cta.target", "CTA 새 탭(target=_blank, rel=noopener)", page.get_attribute("#cta-btn", "target") == "_blank" and "noopener" in (page.get_attribute("#cta-btn", "rel") or ""))
-        check("cta.title_price", "카드에 상품명·9,900원·24쪽 표기",
+        check("cta.title_price", "카드에 상품명·9,900원·26쪽 표기",
               "이별 후 재회 타이밍 & 상황별 첫 카톡 실전 로드맵" in page.inner_text("#cta-card")
-              and "9,900원" in page.inner_text("#cta-card") and "24쪽" in page.inner_text("#cta-card"))
+              and "9,900원" in page.inner_text("#cta-card") and "26쪽" in page.inner_text("#cta-card"))
         if not IS_LIVE:
             page.locator("#cta-card").scroll_into_view_if_needed()
             page.wait_for_timeout(120)

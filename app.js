@@ -547,7 +547,7 @@
         '<div class="cta-in">' +
           '<span class="cta-kicker">KJI 출판 · 재회 로드맵</span>' +
           '<h3 class="cta-title">' + escapeHtml(GUIDE.title || '이별 후 재회 타이밍 & 상황별 첫 카톡 실전 로드맵') + '</h3>' +
-          '<p class="cta-desc">지금의 결과에서 한 걸음 더 — 이별 사유 5유형 진단표, 냉각기 계산법, 상황별 첫 카톡 25선, 절대 보내면 안 되는 멘트 12선, 답장에서 만남으로 이어지는 3단계 대화법, 재회 후 재발 방지 체크리스트까지 <b>' + escapeHtml(GUIDE.pageLabel || 'A4 24쪽 PDF') + '</b>에 담았어요.</p>' +
+          '<p class="cta-desc">지금의 결과에서 한 걸음 더 — 이별 사유 5유형 진단표, 냉각기 계산법, 상황별 첫 카톡 25선, 절대 보내면 안 되는 멘트 12선, 내 상황이 없을 때의 만능 조립 공식과 2·3·4턴 후속 대답, 답장에서 만남으로 이어지는 3단계 대화법, 재회 후 재발 방지 체크리스트까지 <b>' + escapeHtml(GUIDE.pageLabel || 'A4 26쪽 PDF') + '</b>에 담았어요.</p>' +
           '<div class="cta-chips">' + chips + '</div>' +
           '<div class="cta-price-row">' +
             '<span class="cta-price"><span class="l">크티 KJI 출판</span><span class="v">' + escapeHtml(GUIDE.priceLabel || '9,900원') + '</span></span>' +
