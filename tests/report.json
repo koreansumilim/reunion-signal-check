@@ -1,0 +1,467 @@
+{
+ "generated_at": "2026-12-20T18:16:07+09:00",
+ "mode": "local",
+ "base_url": "http://127.0.0.1:48145/",
+ "passed": 73,
+ "total": 73,
+ "failed": 0,
+ "metrics": {
+  "landing_desktop_hscroll": 0,
+  "result_desktop_hscroll": 0,
+  "desktop": {
+   "console_errors": 0,
+   "page_errors": 0,
+   "failed_requests": 0,
+   "external_requests": 0
+  },
+  "landing_mobile_hscroll": 0,
+  "quiz_mobile_hscroll": 0,
+  "result_mobile_hscroll": 0,
+  "mobile": {
+   "console_errors": 0,
+   "page_errors": 0,
+   "failed_requests": 0,
+   "external_requests": 0
+  }
+ },
+ "results": [
+  {
+   "id": "static.files",
+   "name": "필수 파일 존재 (.nojekyll 포함)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "static.no_external",
+   "name": "외부 CDN/폰트/스크립트 리소스 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "static.canonical",
+   "name": "canonical = 배포 주소",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "static.og",
+   "name": "OG/Twitter 절대 URL + previews/og.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "static.robots",
+   "name": "robots.txt — Allow + Sitemap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "static.sitemap",
+   "name": "sitemap.xml — 배포 주소 포함",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "static.og_image",
+   "name": "previews/og.png 존재(1200x630)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "static.pdf",
+   "name": "유료 PDF 20~24쪽 · 파일 존재",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "static.config_ctee",
+   "name": "config.js guide.cteeUrl = 크티 상품 URL",
+   "ok": true,
+   "detail": "https://ctee.kr/item/store/131770"
+  },
+  {
+   "id": "static.tone_words",
+   "name": "app.js — 금지 톤(포기/불가) 문구 없음",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "static.cta_label",
+   "name": "app.js CTA 라벨이 steering 문구 포함",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "live.http200",
+   "name": "HTTP 200 로딩",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "id": "seo.title",
+   "name": "타이틀 일치",
+   "ok": true,
+   "detail": "이별 후 재회 가능성 1분 진단 | 재회 타이밍 · 냉각기 · 상황별 첫 카톡"
+  },
+  {
+   "id": "seo.description",
+   "name": "meta description 존재",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "seo.jsonld_none",
+   "name": "외부 스크립트 0개",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "landing.h1",
+   "name": "랜딩 H1 노출",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "landing.tiers",
+   "name": "4단계 결과 카드 4개(높음/조건부 가능/신중 필요/장기 냉각기 권장)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "landing.faq",
+   "name": "FAQ 5개",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "landing.hopeful",
+   "name": "랜딩에 희망 톤 문장 포함",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "landing.disclaimer",
+   "name": "푸터 참고용 안내 문구",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "landing.brand",
+   "name": "config brandName 반영",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "landing.desktop_nohscroll",
+   "name": "데스크톱 1280 랜딩 가로 스크롤 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "quiz.start",
+   "name": "진단 시작 → 1번 문항·진행률 1/10",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "quiz.back_disabled",
+   "name": "1번 문항에서 이전 버튼 비활성",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "quiz.options_count",
+   "name": "1번 문항 선택지 4개",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "quiz.progress0",
+   "name": "진행률 바 0%에서 시작",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "quiz.q2",
+   "name": "선택 후 2번 문항으로 이동",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "quiz.progress10",
+   "name": "진행률 바 10%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "quiz.back_keep",
+   "name": "이전 문항으로 복귀 + 선택 유지",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "quiz.keyboard",
+   "name": "숫자 키로 선택지 고르기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "result.full_flow",
+   "name": "10문항 풀 플로우 → 결과 화면",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "result.tier_high",
+   "name": "높음 등급 · 밴드 60~80%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "result.percent_high",
+   "name": "높음 아키타입 확률 80%",
+   "ok": true,
+   "detail": "80%"
+  },
+  {
+   "id": "result.cooling_high",
+   "name": "냉각기 총 3주 · 지금부터 0주",
+   "ok": true,
+   "detail": "약 3주 / 0주"
+  },
+  {
+   "id": "result.dodont",
+   "name": "지금 해야 할 것 3 · 하지 말 것 3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "result.disclaimer",
+   "name": "결과 화면 참고용 안내 문구",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "result.safety",
+   "name": "결과 화면 안전 안내 문구",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "result.url_sync",
+   "name": "결과 URL에 ?a= 코드 기록",
+   "ok": true,
+   "detail": "http://127.0.0.1:48145/?a=0023232101"
+  },
+  {
+   "id": "result.desktop_nohscroll",
+   "name": "데스크톱 1280 결과 가로 스크롤 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "cta.active",
+   "name": "유료 로드맵 CTA 활성 (ctee.kr/item/store/<ID>)",
+   "ok": true,
+   "detail": "https://ctee.kr/item/store/131770"
+  },
+  {
+   "id": "cta.href_matches_config",
+   "name": "CTA href = config.guide.cteeUrl",
+   "ok": true,
+   "detail": "https://ctee.kr/item/store/131770 vs https://ctee.kr/item/store/131770"
+  },
+  {
+   "id": "cta.label",
+   "name": "CTA 라벨 = steering 문구 (9,900원·첫 카톡 25선)",
+   "ok": true,
+   "detail": "실수 없이 다시 연결되는 상황별 첫 카톡 25선 & 재회 로드맵 보기 (9,900원)\n↗"
+  },
+  {
+   "id": "cta.target",
+   "name": "CTA 새 탭(target=_blank, rel=noopener)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "cta.title_price",
+   "name": "카드에 상품명·9,900원·24쪽 표기",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "share.toast",
+   "name": "링크 복사 → 토스트 안내",
+   "ok": true,
+   "detail": "결과 링크를 복사했어요"
+  },
+  {
+   "id": "arch.high",
+   "name": "높음 아키타입 — 등급·밴드·확률·냉각기 일치",
+   "ok": true,
+   "detail": "tier=high pct=80% cool=약 3주/0주"
+  },
+  {
+   "id": "tone.high",
+   "name": "높음 결과 — 희망 단절 문구 없음",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "arch.condition",
+   "name": "조건부 가능 아키타입 — 등급·밴드·확률·냉각기 일치",
+   "ok": true,
+   "detail": "tier=condition pct=44% cool=약 6주/0주"
+  },
+  {
+   "id": "tone.condition",
+   "name": "조건부 가능 결과 — 희망 단절 문구 없음",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "arch.careful",
+   "name": "신중 필요 아키타입 — 등급·밴드·확률·냉각기 일치",
+   "ok": true,
+   "detail": "tier=careful pct=22% cool=약 9주/6주"
+  },
+  {
+   "id": "tone.careful",
+   "name": "신중 필요 결과 — 희망 단절 문구 없음",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "arch.long",
+   "name": "장기 냉각기 권장 아키타입 — 등급·밴드·확률·냉각기 일치",
+   "ok": true,
+   "detail": "tier=long pct=5% cool=약 18주/17주"
+  },
+  {
+   "id": "tone.long",
+   "name": "장기 냉각기 권장 결과 — 희망 단절 문구 없음",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "tone.long_hopeful",
+   "name": "장기 냉각기 결과 — 희망 톤 문장 포함",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "tone.long_cta",
+   "name": "장기 냉각기 결과 — 해결책 중심 CTA 유지",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "tone.long_dodont",
+   "name": "장기 냉각기 — 행동 가이드 3+3 유지",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "share.invalid_code",
+   "name": "잘못된 공유 코드 → 랜딩 표시",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "share.restore",
+   "name": "공유 링크 재진입 → 같은 결과 복원",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "result.restart",
+   "name": "처음부터 다시 진단하기 → 1번 문항",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "result.home",
+   "name": "메인으로 → 랜딩 복귀",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "errors.desktop.console",
+   "name": "데스크톱 콘솔 에러 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "errors.desktop.page",
+   "name": "데스크톱 페이지 예외 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "errors.desktop.failed",
+   "name": "데스크톱 실패 요청 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "errors.desktop.external",
+   "name": "데스크톱 외부 요청 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "mobile.landing_nohscroll",
+   "name": "모바일 390 랜딩 가로 스크롤 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "mobile.quiz_nohscroll",
+   "name": "모바일 390 문항 가로 스크롤 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "mobile.result_nohscroll",
+   "name": "모바일 390 결과 가로 스크롤 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "mobile.result_tier",
+   "name": "모바일 풀 플로우 → 신중 필요 결과",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "mobile.cta_visible_width",
+   "name": "모바일 CTA 버튼이 화면 폭 안에 표시",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "errors.mobile.console",
+   "name": "모바일 콘솔 에러 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "errors.mobile.page",
+   "name": "모바일 페이지 예외 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "errors.mobile.failed",
+   "name": "모바일 실패 요청 0",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "errors.mobile.external",
+   "name": "모바일 외부 요청 0",
+   "ok": true,
+   "detail": "[]"
+  }
+ ]
+}
