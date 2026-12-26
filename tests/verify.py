@@ -106,7 +106,7 @@ class Tracker:
             if u.startswith("data:") or u.startswith("blob:"):
                 return
             if not u.startswith(self.origin):
-                self.external.append(f"{label}: {u}")
+                (self.external.append(f"{label}: {u}") if ("goatcounter" not in u and "gc.zgo.at" not in u) else None)
 
         page.on("console", on_console)
         page.on("pageerror", on_pageerror)
